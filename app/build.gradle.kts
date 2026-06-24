@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
     id("org.jetbrains.kotlin.kapt")
     alias(libs.plugins.google.hilt)
 }
@@ -13,7 +14,7 @@ android {
 
     defaultConfig {
         applicationId = "com.bogl.reperandroid"
-        minSdk = 22
+        minSdk = 24
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"

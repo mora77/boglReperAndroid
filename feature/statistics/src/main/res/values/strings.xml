@@ -1,0 +1,5 @@
+<resources>
+    <string name="statistics_title">Estadísticas</string>
+    <string name="statistics_subtitle">Aquí veremos estadísticas del repertorio</string>
+    <string name="statistics_back_button">Regresar</string>
+</resources>

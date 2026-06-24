@@ -1,0 +1,5 @@
+<resources>
+    <string name="onboarding_title">Registro de grupo</string>
+    <string name="onboarding_subtitle">Aquí registraremos el grupo y sus integrantes</string>
+    <string name="onboarding_finish_button">Finalizar registro</string>
+</resources>

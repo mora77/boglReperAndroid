@@ -1,0 +1,6 @@
+<resources>
+    <string name="auth_app_title">BOGLReperAndroid</string>
+    <string name="auth_app_subtitle">Controla el repertorio de tu grupo musical</string>
+    <string name="auth_login_button">Iniciar sesión</string>
+    <string name="auth_register_group_button">Registrar grupo</string>
+</resources>

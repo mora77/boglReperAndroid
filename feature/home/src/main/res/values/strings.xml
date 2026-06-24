@@ -1,0 +1,7 @@
+<resources>
+    <string name="home_title">Inicio</string>
+    <string name="home_subtitle">Bienvenido a tu panel musical</string>
+    <string name="home_repertoire_button">Repertorio</string>
+    <string name="home_statistics_button">Estadísticas</string>
+    <string name="home_performance_button">Modo presentación</string>
+</resources>

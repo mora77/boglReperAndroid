@@ -1,0 +1,5 @@
+<resources>
+    <string name="performance_title">Modo presentación</string>
+    <string name="performance_subtitle">Aquí estará la lista de canciones para tocar en vivo</string>
+    <string name="performance_back_button">Regresar</string>
+</resources>

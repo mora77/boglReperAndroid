@@ -1,0 +1,5 @@
+<resources>
+    <string name="repertoire_title">Repertorio</string>
+    <string name="repertoire_subtitle">Aquí aparecerán las canciones del grupo</string>
+    <string name="repertoire_back_button">Regresar</string>
+</resources>
